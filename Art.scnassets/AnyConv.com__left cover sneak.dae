@@ -1,0 +1,1099 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Assimp</author>
+      <authoring_tool>FBX SDK/FBX Plugins version 2020.2</authoring_tool>
+    </contributor>
+    <created>2026-02-24T02:54:09</created>
+    <modified>2026-02-24T02:54:09</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Y_UP</up_axis>
+  </asset>
+  <library_geometries>
+  </library_geometries>
+  <library_controllers>
+  </library_controllers>
+  <library_visual_scenes>
+    <visual_scene id="RootNode" name="RootNode">
+      <node id="mixamorigwHips"  name="mixamorig:Hips" type="NODE">
+        <matrix sid="matrix">1 0 0 0 0 1 0 21.012012 0 0 1 0 0 0 0 1</matrix>
+        <node id="mixamorigwSpine_aAssimpFbxa_Translation"  name="mixamorig:Spine_$AssimpFbx$_Translation" type="NODE">
+          <matrix sid="matrix">1 0 0 0 0 1 0 8.3699999 0 0 1 -0.75470001 0 0 0 1</matrix>
+          <node id="mixamorigwSpine_aAssimpFbxa_PreRotation"  name="mixamorig:Spine_$AssimpFbx$_PreRotation" type="NODE">
+            <matrix sid="matrix">1 0 0 0 0 0.99595982 0.089799978 0 0 -0.089799978 0.99595982 0 0 0 0 1</matrix>
+            <node id="mixamorigwSpine_aAssimpFbxa_Rotation"  name="mixamorig:Spine_$AssimpFbx$_Rotation" type="NODE">
+              <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+              <node id="mixamorigwSpine"  name="mixamorig:Spine" type="NODE">
+                <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                <node id="mixamorigwSpine1"  name="mixamorig:Spine1" type="NODE">
+                  <matrix sid="matrix">1 0 0 0 0 1 0 9.8045998 0 0 1 0 0 0 0 1</matrix>
+                  <node id="mixamorigwSpine2"  name="mixamorig:Spine2" type="NODE">
+                    <matrix sid="matrix">1 0 0 0 0 1 0 11.2053 0 0 1 0 0 0 0 1</matrix>
+                    <node id="mixamorigwNeck_aAssimpFbxa_Translation"  name="mixamorig:Neck_$AssimpFbx$_Translation" type="NODE">
+                      <matrix sid="matrix">1 0 0 0 0 1 0 12.606 0 0 1 0 0 0 0 1</matrix>
+                      <node id="mixamorigwNeck_aAssimpFbxa_PreRotation"  name="mixamorig:Neck_$AssimpFbx$_PreRotation" type="NODE">
+                        <matrix sid="matrix">1 0 0 0 0 0.99595982 -0.089799978 0 0 0.089799978 0.99595982 0 0 0 0 1</matrix>
+                        <node id="mixamorigwNeck_aAssimpFbxa_Rotation"  name="mixamorig:Neck_$AssimpFbx$_Rotation" type="NODE">
+                          <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                          <node id="mixamorigwNeck"  name="mixamorig:Neck" type="NODE">
+                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                            <node id="mixamorigwHead"  name="mixamorig:Head" type="NODE">
+                              <matrix sid="matrix">1 0 0 0 0 1 0 8.6863003 0 0 1 2.2177 0 0 0 1</matrix>
+                              <node id="mixamorigwHeadTop_End"  name="mixamorig:HeadTop_End" type="NODE">
+                                <matrix sid="matrix">1 0 0 0 0 1 0 28.1292 0 0 1 7.1817999 0 0 0 1</matrix>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node id="mixamorigwLeftShoulder_aAssimpFbxa_Translation"  name="mixamorig:LeftShoulder_$AssimpFbx$_Translation" type="NODE">
+                      <matrix sid="matrix">1 0 0 6.2792001 0 1 0 9.5455999 0 0 1 -0.2861 0 0 0 1</matrix>
+                      <node id="mixamorigwLeftShoulder_aAssimpFbxa_PreRotation"  name="mixamorig:LeftShoulder_$AssimpFbx$_PreRotation" type="NODE">
+                        <matrix sid="matrix">-0.044314995 0.90449947 -0.42416626 0 -0.00079394242 -0.42461511 -0.90537363 0 -0.9990173 -0.039784864 0.019534936 0 0 0 0 1</matrix>
+                        <node id="mixamorigwLeftShoulder_aAssimpFbxa_Rotation"  name="mixamorig:LeftShoulder_$AssimpFbx$_Rotation" type="NODE">
+                          <matrix sid="matrix">0.99989784 -0.014244629 -0.0012203549 0 0.014274543 0.9899351 0.14080046 0 -0.00079757837 -0.1408035 0.99003726 0 0 0 0 1</matrix>
+                          <node id="mixamorigwLeftShoulder"  name="mixamorig:LeftShoulder" type="NODE">
+                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                            <node id="mixamorigwLeftArm_aAssimpFbxa_Translation"  name="mixamorig:LeftArm_$AssimpFbx$_Translation" type="NODE">
+                              <matrix sid="matrix">1 0 0 -0 0 1 0 13.5794 0 0 1 -0 0 0 0 1</matrix>
+                              <node id="mixamorigwLeftArm_aAssimpFbxa_PreRotation"  name="mixamorig:LeftArm_$AssimpFbx$_PreRotation" type="NODE">
+                                <matrix sid="matrix">0.98790145 0.14879817 -0.043701138 0 -0.15508282 0.94786721 -0.27838299 0 0 0.28179225 0.95947546 0 0 0 0 1</matrix>
+                                <node id="mixamorigwLeftArm_aAssimpFbxa_Rotation"  name="mixamorig:LeftArm_$AssimpFbx$_Rotation" type="NODE">
+                                  <matrix sid="matrix">0.97986704 -0.17890561 -0.088619381 0 0.19822732 0.81887001 0.53866303 0 -0.023802079 -0.54538494 0.83784771 0 0 0 0 1</matrix>
+                                  <node id="mixamorigwLeftArm"  name="mixamorig:LeftArm" type="NODE">
+                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                    <node id="mixamorigwLeftForeArm_aAssimpFbxa_Translation"  name="mixamorig:LeftForeArm_$AssimpFbx$_Translation" type="NODE">
+                                      <matrix sid="matrix">1 0 0 0 0 1 0 28.17 0 0 1 0 0 0 0 1</matrix>
+                                      <node id="mixamorigwLeftForeArm_aAssimpFbxa_PreRotation"  name="mixamorig:LeftForeArm_$AssimpFbx$_PreRotation" type="NODE">
+                                        <matrix sid="matrix">0.97759771 -0.21029918 -0.0087707601 0 0.210482 0.97674859 0.040736381 0 0 -0.041669883 0.99913144 0 0 0 0 1</matrix>
+                                        <node id="mixamorigwLeftForeArm_aAssimpFbxa_Rotation"  name="mixamorig:LeftForeArm_$AssimpFbx$_Rotation" type="NODE">
+                                          <matrix sid="matrix">0.97758812 0.21048199 -0.0043375646 0 -0.210482 0.97674859 -0.040736381 0 -0.004337565 0.040736381 0.99916047 0 0 0 0 1</matrix>
+                                          <node id="mixamorigwLeftForeArm"  name="mixamorig:LeftForeArm" type="NODE">
+                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                            <node id="mixamorigwLeftHand_aAssimpFbxa_Translation"  name="mixamorig:LeftHand_$AssimpFbx$_Translation" type="NODE">
+                                              <matrix sid="matrix">1 0 0 -0 0 1 0 23.741501 0 0 1 -0 0 0 0 1</matrix>
+                                              <node id="mixamorigwLeftHand_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHand_$AssimpFbx$_PreRotation" type="NODE">
+                                                <matrix sid="matrix">0.97702885 0.15696156 -0.14414455 0 -0.13358964 0.9781031 0.15958732 0 0.16603732 -0.1366652 0.97660339 0 0 0 0 1</matrix>
+                                                <node id="mixamorigwLeftHand_aAssimpFbxa_Rotation"  name="mixamorig:LeftHand_$AssimpFbx$_Rotation" type="NODE">
+                                                  <matrix sid="matrix">0.95479155 -0.010484554 0.29709122 0 0.052695174 0.98952091 -0.13443083 0 -0.2925685 0.1440087 0.94533867 0 0 0 0 1</matrix>
+                                                  <node id="mixamorigwLeftHand"  name="mixamorig:LeftHand" type="NODE">
+                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                    <node id="mixamorigwLeftHandThumb1_aAssimpFbxa_Translation"  name="mixamorig:LeftHandThumb1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 -2.4460001 0 1 0 0.7859 0 0 1 1.3223 0 0 0 1</matrix>
+                                                      <node id="mixamorigwLeftHandThumb1_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandThumb1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.68440586 -0.63352257 0.36088464 0 0.72910124 0.59468639 -0.33876169 0 0 0.49497193 0.86890894 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandThumb1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.85094708 0.52520466 -0.007008275 0 -0.52387953 0.84961271 0.060897522 0 0.037937984 -0.048149079 0.99811941 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwLeftHandThumb1"  name="mixamorig:LeftHandThumb1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwLeftHandThumb2_aAssimpFbxa_Translation"  name="mixamorig:LeftHandThumb2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 -0.88090003 0 1 0 2.1372001 0 0 1 -0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwLeftHandThumb2_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandThumb2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99525309 -0.097320601 0 0 0.097320601 0.99525309 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandThumb2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.92101735 -0.38912937 -0.017478392 0 0.38905561 0.9167943 0.090133265 0 -0.019049406 -0.089814357 0.99577636 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwLeftHandThumb2"  name="mixamorig:LeftHandThumb2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwLeftHandThumb3_aAssimpFbxa_Translation"  name="mixamorig:LeftHandThumb3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.027100001 0 1 0 3.1041 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwLeftHandThumb3_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandThumb3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.95780194 0.28742906 0 0 -0.28742906 0.95780194 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwLeftHandThumb3_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandThumb3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.94200754 -0.33143243 -0.05267185 0 0.30367243 0.90865254 -0.28658959 0 0.1428455 0.25397459 0.95660448 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwLeftHandThumb3"  name="mixamorig:LeftHandThumb3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwLeftHandThumb4"  name="mixamorig:LeftHandThumb4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 0.85369998 0 1 0 2.3603001 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwLeftHandIndex1_aAssimpFbxa_Translation"  name="mixamorig:LeftHandIndex1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 -4.3505001 0 1 0 8.8899002 0 0 1 -0.056200001 0 0 0 1</matrix>
+                                                      <node id="mixamorigwLeftHandIndex1_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandIndex1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.96888107 -0.24372953 0.043189734 0 0.24752665 0.95401824 -0.1690554 0 0 0.17448519 0.98465979 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandIndex1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.99154168 0.12921847 0.012154954 0 -0.12912345 0.972651 0.19307324 0 0.013126101 -0.19300964 0.98110908 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwLeftHandIndex1"  name="mixamorig:LeftHandIndex1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwLeftHandIndex2_aAssimpFbxa_Translation"  name="mixamorig:LeftHandIndex2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 -0.0046999999 0 1 0 1.8685 0 0 1 -0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwLeftHandIndex2_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandIndex2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99929053 0.037662275 0 0 -0.037662275 0.99929053 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandIndex2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99999654 -0.0026292868 4.5238412e-05 0 0.002629125 0.99928707 -0.037662163 0 5.3818465e-05 0.037662152 0.99929053 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwLeftHandIndex2"  name="mixamorig:LeftHandIndex2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwLeftHandIndex3_aAssimpFbxa_Translation"  name="mixamorig:LeftHandIndex3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.00019999999 0 1 0 1.7558 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwLeftHandIndex3_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandIndex3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99821383 0.059741929 0 0 -0.059741929 0.99821383 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwLeftHandIndex3_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandIndex3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99999404 -0.0034524035 -0.00011003033 0 0.0034396637 0.99820793 -0.059741914 0 0.00031608634 0.05974118 0.99821383 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwLeftHandIndex3"  name="mixamorig:LeftHandIndex3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwLeftHandIndex4"  name="mixamorig:LeftHandIndex4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 0.0044999998 0 1 0 1.2618001 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwLeftHandMiddle1_aAssimpFbxa_Translation"  name="mixamorig:LeftHandMiddle1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 -1.1967 0 1 0 9.6773996 0 0 1 -0.1981 0 0 0 1</matrix>
+                                                      <node id="mixamorigwLeftHandMiddle1_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandMiddle1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.98760742 -0.15649267 0.01190299 0 0.15694469 0.98476297 -0.074902065 0 0 0.075841941 0.99711984 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandMiddle1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.99950671 0.031354137 0.001816942 0 -0.031383678 0.99488372 0.096028641 0 0.0012032487 -0.096038289 0.99537694 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwLeftHandMiddle1"  name="mixamorig:LeftHandMiddle1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwLeftHandMiddle2_aAssimpFbxa_Translation"  name="mixamorig:LeftHandMiddle2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 0.0063999998 0 1 0 2.003 0 0 1 -0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwLeftHandMiddle2_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandMiddle2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99828631 -0.058518857 0 0 0.058518857 0.99828631 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandMiddle2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99999875 0.0015792802 0.00014089028 0 -0.0015848186 0.99828506 0.058518406 0 -4.8231701e-05 -0.058518555 0.99828631 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwLeftHandMiddle2"  name="mixamorig:LeftHandMiddle2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwLeftHandMiddle3_aAssimpFbxa_Translation"  name="mixamorig:LeftHandMiddle3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.0031999999 0 1 0 1.9802999 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwLeftHandMiddle3_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandMiddle3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.98531419 -0.17075123 0 0 0.17075123 0.98531419 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwLeftHandMiddle3_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandMiddle3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99996758 0.0080392919 -0.00041348627 0 -0.0078506265 0.98528284 0.17075187 0 0.001780125 -0.17074309 0.98531395 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwLeftHandMiddle3"  name="mixamorig:LeftHandMiddle3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwLeftHandMiddle4"  name="mixamorig:LeftHandMiddle4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 -0.0096000005 0 1 0 1.4945 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwLeftHandRing1_aAssimpFbxa_Translation"  name="mixamorig:LeftHandRing1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 1.3728 0 1 0 9.4874001 0 0 1 0.0087000001 0 0 0 1</matrix>
+                                                      <node id="mixamorigwLeftHandRing1_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandRing1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.9856779 0.16673602 -0.025263185 0 -0.16863905 0.9745549 -0.14766072 0 0 0.14980626 0.98871535 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwLeftHandRing1_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandRing1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.95262843 -0.30326688 -0.022984965 0 0.30283397 0.93884808 0.16387786 0 -0.028119341 -0.16307534 0.98621285 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwLeftHandRing1"  name="mixamorig:LeftHandRing1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwLeftHandRing2_aAssimpFbxa_Translation"  name="mixamorig:LeftHandRing2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 0.023700001 0 1 0 1.5092 0 0 1 0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwLeftHandRing2_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandRing2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99507326 -0.099142604 0 0 0.099142604 0.99507326 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwLeftHandRing2_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandRing2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.9998135 0.019302122 0.0006013168 0 -0.019266646 0.99488765 0.099133193 0 0.0013152383 -0.099126287 0.99507397 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwLeftHandRing2"  name="mixamorig:LeftHandRing2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwLeftHandRing3_aAssimpFbxa_Translation"  name="mixamorig:LeftHandRing3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 -0.0060999999 0 1 0 1.694 0 0 1 -0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwLeftHandRing3_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandRing3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99396956 -0.10965624 0 0 0.10965624 0.99396956 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwLeftHandRing3_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandRing3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99993724 0.011157908 -0.0010096837 0 -0.010979922 0.99390936 0.10965258 0 0.0022270272 -0.10963461 0.99396944 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwLeftHandRing3"  name="mixamorig:LeftHandRing3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwLeftHandRing4"  name="mixamorig:LeftHandRing4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 -0.0176 0 1 0 1.1924 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwLeftHandPinky1_aAssimpFbxa_Translation"  name="mixamorig:LeftHandPinky1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 4.1745 0 1 0 7.4303002 0 0 1 -0.19509999 0 0 0 1</matrix>
+                                                      <node id="mixamorigwLeftHandPinky1_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandPinky1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.92859727 0.35524333 -0.10728135 0 -0.3710891 0.88894552 -0.26845619 0 0 0.28909862 0.95729929 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandPinky1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.86445183 -0.49790624 -0.069371752 0 0.49642789 0.82371569 0.27395591 0 -0.079261772 -0.27125975 0.95923704 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwLeftHandPinky1"  name="mixamorig:LeftHandPinky1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwLeftHandPinky2_aAssimpFbxa_Translation"  name="mixamorig:LeftHandPinky2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 0.0266 0 1 0 1.4664 0 0 1 0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwLeftHandPinky2_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandPinky2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99996316 -0.008585169 0 0 0.008585169 0.99996316 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandPinky2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99974394 0.02262814 5.8568257e-05 0 -0.022627808 0.9997071 0.0085841073 0 0.00013569127 -0.0085832346 0.99996316 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwLeftHandPinky2"  name="mixamorig:LeftHandPinky2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwLeftHandPinky3_aAssimpFbxa_Translation"  name="mixamorig:LeftHandPinky3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 -0.0062000002 0 1 0 1.3801 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwLeftHandPinky3_aAssimpFbxa_PreRotation"  name="mixamorig:LeftHandPinky3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99546373 0.095142126 0 0 -0.095142126 0.99546373 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwLeftHandPinky3_aAssimpFbxa_Rotation"  name="mixamorig:LeftHandPinky3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99975866 0.021917701 0.0014735057 0 -0.021678163 0.99522823 -0.095135428 0 -0.0035516245 0.095080525 0.99546319 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwLeftHandPinky3"  name="mixamorig:LeftHandPinky3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwLeftHandPinky4"  name="mixamorig:LeftHandPinky4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 -0.020400001 0 1 0 0.77219999 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node id="mixamorigwRightShoulder_aAssimpFbxa_Translation"  name="mixamorig:RightShoulder_$AssimpFbx$_Translation" type="NODE">
+                      <matrix sid="matrix">1 0 0 -6.2792001 0 1 0 9.5437002 0 0 1 -0.26589999 0 0 0 1</matrix>
+                      <node id="mixamorigwRightShoulder_aAssimpFbxa_PreRotation"  name="mixamorig:RightShoulder_$AssimpFbx$_PreRotation" type="NODE">
+                        <matrix sid="matrix">-0.04105119 -0.90449959 0.42449427 0 0.00083037192 -0.42488313 -0.90524781 0 0.99915671 -0.036809012 0.018193029 0 0 0 0 1</matrix>
+                        <node id="mixamorigwRightShoulder_aAssimpFbxa_Rotation"  name="mixamorig:RightShoulder_$AssimpFbx$_Rotation" type="NODE">
+                          <matrix sid="matrix">0.99990052 0.014084382 0.00078421051 0 -0.014054449 0.98993433 0.1408284 0 0.001207164 -0.14082541 0.99003375 0 0 0 0 1</matrix>
+                          <node id="mixamorigwRightShoulder"  name="mixamorig:RightShoulder" type="NODE">
+                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                            <node id="mixamorigwRightArm_aAssimpFbxa_Translation"  name="mixamorig:RightArm_$AssimpFbx$_Translation" type="NODE">
+                              <matrix sid="matrix">1 0 0 0 0 1 0 13.5794 0 0 1 -0 0 0 0 1</matrix>
+                              <node id="mixamorigwRightArm_aAssimpFbxa_PreRotation"  name="mixamorig:RightArm_$AssimpFbx$_PreRotation" type="NODE">
+                                <matrix sid="matrix">0.987445 -0.15156777 0.044493001 0 0.15796334 0.94746566 -0.27813032 0 0 0.28166664 0.95951235 0 0 0 0 1</matrix>
+                                <node id="mixamorigwRightArm_aAssimpFbxa_Rotation"  name="mixamorig:RightArm_$AssimpFbx$_Rotation" type="NODE">
+                                  <matrix sid="matrix">0.97995216 0.17844696 0.088602766 0 -0.19782957 0.81883931 0.53885591 0 0.023605777 -0.54558128 0.83772546 0 0 0 0 1</matrix>
+                                  <node id="mixamorigwRightArm"  name="mixamorig:RightArm" type="NODE">
+                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                    <node id="mixamorigwRightForeArm_aAssimpFbxa_Translation"  name="mixamorig:RightForeArm_$AssimpFbx$_Translation" type="NODE">
+                                      <matrix sid="matrix">1 0 0 0 0 1 0 28.1712 0 0 1 -0 0 0 0 1</matrix>
+                                      <node id="mixamorigwRightForeArm_aAssimpFbxa_PreRotation"  name="mixamorig:RightForeArm_$AssimpFbx$_PreRotation" type="NODE">
+                                        <matrix sid="matrix">0.97650033 0.21533296 0.0088798041 0 -0.21551597 0.97567111 0.040234286 0 0 -0.041202534 0.99915081 0 0 0 0 1</matrix>
+                                        <node id="mixamorigwRightForeArm_aAssimpFbxa_Rotation"  name="mixamorig:RightForeArm_$AssimpFbx$_Rotation" type="NODE">
+                                          <matrix sid="matrix">0.97649044 -0.21551599 0.0043889559 0 0.21551597 0.97567105 -0.04023429 0 0.0043889554 0.04023429 0.99918061 0 0 0 0 1</matrix>
+                                          <node id="mixamorigwRightForeArm"  name="mixamorig:RightForeArm" type="NODE">
+                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                            <node id="mixamorigwRightHand_aAssimpFbxa_Translation"  name="mixamorig:RightHand_$AssimpFbx$_Translation" type="NODE">
+                                              <matrix sid="matrix">1 0 0 0 0 1 0 23.7514 0 0 1 -0 0 0 0 1</matrix>
+                                              <node id="mixamorigwRightHand_aAssimpFbxa_PreRotation"  name="mixamorig:RightHand_$AssimpFbx$_PreRotation" type="NODE">
+                                                <matrix sid="matrix">0.97028214 -0.18615264 0.15459536 0 0.16004461 0.97288203 0.16699153 0 -0.18148896 -0.13728674 0.97376281 0 0 0 0 1</matrix>
+                                                <node id="mixamorigwRightHand_aAssimpFbxa_Rotation"  name="mixamorig:RightHand_$AssimpFbx$_Rotation" type="NODE">
+                                                  <matrix sid="matrix">0.95130128 0.015983533 -0.3078478 0 -0.057124529 0.99049848 -0.12509744 0 0.30292332 0.13659103 0.94317561 0 0 0 0 1</matrix>
+                                                  <node id="mixamorigwRightHand"  name="mixamorig:RightHand" type="NODE">
+                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                    <node id="mixamorigwRightHandThumb1_aAssimpFbxa_Translation"  name="mixamorig:RightHandThumb1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 2.4528 0 1 0 0.71039999 0 0 1 1.3788 0 0 0 1</matrix>
+                                                      <node id="mixamorigwRightHandThumb1_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandThumb1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.66133541 0.644054 -0.3844865 0 -0.7500903 0.56784594 -0.33899191 0 0 0.51258695 0.85863531 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation"  name="mixamorig:RightHandThumb1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.85181987 -0.52377194 0.0081204642 0 0.5218401 0.84982568 0.074022651 0 -0.045671966 -0.058816381 0.9972235 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwRightHandThumb1"  name="mixamorig:RightHandThumb1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwRightHandThumb2_aAssimpFbxa_Translation"  name="mixamorig:RightHandThumb2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 0.8714 0 1 0 2.1519001 0 0 1 0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwRightHandThumb2_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandThumb2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99727637 -0.07375516 0 0 0.07375516 0.99727637 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation"  name="mixamorig:RightHandThumb2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.90665835 0.42170456 0.011660332 0 -0.42145678 0.90421659 0.069040388 0 0.018571181 -0.067510366 0.99754578 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwRightHandThumb2"  name="mixamorig:RightHandThumb2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwRightHandThumb3_aAssimpFbxa_Translation"  name="mixamorig:RightHandThumb3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 -0.1543 0 1 0 3.0488 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwRightHandThumb3_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandThumb3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99892324 0.046393391 0 0 -0.046393391 0.99892324 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwRightHandThumb3_aAssimpFbxa_Rotation"  name="mixamorig:RightHandThumb3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.97842884 0.20645934 0.0071748607 0 -0.20592265 0.97748512 -0.046029467 0 -0.016516533 0.043559089 0.9989143 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwRightHandThumb3"  name="mixamorig:RightHandThumb3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwRightHandThumb4"  name="mixamorig:RightHandThumb4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 -0.71710002 0 1 0 2.7117 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwRightHandIndex1_aAssimpFbxa_Translation"  name="mixamorig:RightHandIndex1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 4.0766001 0 1 0 8.5895004 0 0 1 -0.057999998 0 0 0 1</matrix>
+                                                      <node id="mixamorigwRightHandIndex1_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandIndex1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.94691557 0.31745553 -0.050724261 0 -0.32148245 0.93505442 -0.14940657 0 0 0.15778236 0.98747391 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation"  name="mixamorig:RightHandIndex1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.98322248 -0.18179296 -0.014994496 0 0.18169649 0.9687953 0.16858812 0 -0.016121536 -0.16848409 0.98557252 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwRightHandIndex1"  name="mixamorig:RightHandIndex1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwRightHandIndex2_aAssimpFbxa_Translation"  name="mixamorig:RightHandIndex2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 0.0065000001 0 1 0 1.944 0 0 1 0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwRightHandIndex2_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandIndex2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99997783 -0.0066618724 0 0 0.0066618724 0.99997783 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation"  name="mixamorig:RightHandIndex2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99999774 0.0021406792 1.5144306e-05 0 -0.0021407325 0.99997556 0.0066618221 0 -8.8311162e-07 -0.0066618389 0.99997783 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwRightHandIndex2"  name="mixamorig:RightHandIndex2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwRightHandIndex3_aAssimpFbxa_Translation"  name="mixamorig:RightHandIndex3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.0023000001 0 1 0 1.9119999 0 0 1 -0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwRightHandIndex3_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandIndex3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.97772652 0.20988308 0 0 -0.20988308 0.97772652 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwRightHandIndex3_aAssimpFbxa_Rotation"  name="mixamorig:RightHandIndex3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99996835 0.0079362337 0.00058691495 0 -0.0076362863 0.97769654 -0.2098837 0 -0.0022395109 0.20987259 0.97772616 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwRightHandIndex3"  name="mixamorig:RightHandIndex3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwRightHandIndex4"  name="mixamorig:RightHandIndex4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 -0.0088 0 1 0 1.3069 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwRightHandMiddle1_aAssimpFbxa_Translation"  name="mixamorig:RightHandMiddle1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 1.4057 0 1 0 9.4406996 0 0 1 -0.1286 0 0 0 1</matrix>
+                                                      <node id="mixamorigwRightHandMiddle1_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandMiddle1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.98996997 0.14118241 -0.0051937024 0 -0.14127791 0.98930079 -0.036393587 0 0 0.036762312 0.99932402 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation"  name="mixamorig:RightHandMiddle1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.99996257 0.0086514521 8.7109482e-05 0 -0.0086449087 0.99870068 0.0502217 0 0.00034749432 -0.050220575 0.99873811 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwRightHandMiddle1"  name="mixamorig:RightHandMiddle1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwRightHandMiddle2_aAssimpFbxa_Translation"  name="mixamorig:RightHandMiddle2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 -0.0055 0 1 0 2.1215999 0 0 1 -0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwRightHandMiddle2_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandMiddle2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99268585 -0.12072593 0 0 0.12072593 0.99268585 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation"  name="mixamorig:RightHandMiddle2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99999446 -0.0033240428 -0.00011272976 0 0.0033133395 0.99268043 0.12072565 0 -0.00028939257 -0.12072535 0.99268591 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwRightHandMiddle2"  name="mixamorig:RightHandMiddle2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwRightHandMiddle3_aAssimpFbxa_Translation"  name="mixamorig:RightHandMiddle3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.0015 0 1 0 2.0501001 0 0 1 -0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwRightHandMiddle3_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandMiddle3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99991107 -0.013335666 0 0 0.013335666 0.99991107 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwRightHandMiddle3_aAssimpFbxa_Rotation"  name="mixamorig:RightHandMiddle3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99999863 -0.0016593805 2.0822725e-05 0 0.0016589552 0.9999097 0.01333565 0 -4.2949763e-05 -0.013335598 0.99991107 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwRightHandMiddle3"  name="mixamorig:RightHandMiddle3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwRightHandMiddle4"  name="mixamorig:RightHandMiddle4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 0.0040000002 0 1 0 1.6729 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwRightHandRing1_aAssimpFbxa_Translation"  name="mixamorig:RightHandRing1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 -1.4274 0 1 0 9.6687002 0 0 1 -0.074600004 0 0 0 1</matrix>
+                                                      <node id="mixamorigwRightHandRing1_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandRing1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.99402916 -0.10696591 0.021549266 0 0.10911497 0.97445136 -0.19631219 0 0 0.19749138 0.9803046 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwRightHandRing1_aAssimpFbxa_Rotation"  name="mixamorig:RightHandRing1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.96347111 0.26660544 0.025396571 0 -0.26605788 0.94200933 0.20452783 0 0.030604418 -0.20381361 0.97853124 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwRightHandRing1"  name="mixamorig:RightHandRing1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwRightHandRing2_aAssimpFbxa_Translation"  name="mixamorig:RightHandRing2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 -0.020300001 0 1 0 1.5917 0 0 1 -0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwRightHandRing2_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandRing2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99907124 -0.043089308 0 0 0.043089308 0.99907124 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwRightHandRing2_aAssimpFbxa_Rotation"  name="mixamorig:RightHandRing2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99987805 -0.015615871 -0.00021315162 0 0.015610552 0.99894941 0.043086588 0 -0.00045990691 -0.043084662 0.9990713 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwRightHandRing2"  name="mixamorig:RightHandRing2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwRightHandRing3_aAssimpFbxa_Translation"  name="mixamorig:RightHandRing3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.0046000001 0 1 0 1.6064 0 0 1 -0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwRightHandRing3_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandRing3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99956721 -0.029418515 0 0 0.029418515 0.99956721 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwRightHandRing3_aAssimpFbxa_Rotation"  name="mixamorig:RightHandRing3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99994862 -0.010138806 0.00023342806 0 0.010127552 0.99951589 0.029417848 0 -0.00053157686 -0.02941397 0.99956721 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwRightHandRing3"  name="mixamorig:RightHandRing3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwRightHandRing4"  name="mixamorig:RightHandRing4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 0.0156 0 1 0 1.1997 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                    <node id="mixamorigwRightHandPinky1_aAssimpFbxa_Translation"  name="mixamorig:RightHandPinky1_$AssimpFbx$_Translation" type="NODE">
+                                                      <matrix sid="matrix">1 0 0 -4.0548 0 1 0 7.7009001 0 0 1 -0.17380001 0 0 0 1</matrix>
+                                                      <node id="mixamorigwRightHandPinky1_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandPinky1_$AssimpFbx$_PreRotation" type="NODE">
+                                                        <matrix sid="matrix">0.93685544 -0.33622894 0.096187308 0 0.34971687 0.90072262 -0.25767589 0 0 0.27504337 0.9614318 0 0 0 0 1</matrix>
+                                                        <node id="mixamorigwRightHandPinky1_aAssimpFbxa_Rotation"  name="mixamorig:RightHandPinky1_$AssimpFbx$_Rotation" type="NODE">
+                                                          <matrix sid="matrix">0.8569721 0.51150882 0.062909596 0 -0.50925082 0.82173187 0.25577414 0 0.07913591 -0.25122806 0.96468747 0 0 0 0 1</matrix>
+                                                          <node id="mixamorigwRightHandPinky1"  name="mixamorig:RightHandPinky1" type="NODE">
+                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                            <node id="mixamorigwRightHandPinky2_aAssimpFbxa_Translation"  name="mixamorig:RightHandPinky2_$AssimpFbx$_Translation" type="NODE">
+                                                              <matrix sid="matrix">1 0 0 -0.046399999 0 1 0 1.4498 0 0 1 0 0 0 0 1</matrix>
+                                                              <node id="mixamorigwRightHandPinky2_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandPinky2_$AssimpFbx$_PreRotation" type="NODE">
+                                                                <matrix sid="matrix">1 0 0 0 0 0.99990106 -0.01406689 0 0 0.01406689 0.99990106 0 0 0 0 1</matrix>
+                                                                <node id="mixamorigwRightHandPinky2_aAssimpFbxa_Rotation"  name="mixamorig:RightHandPinky2_$AssimpFbx$_Rotation" type="NODE">
+                                                                  <matrix sid="matrix">0.99915689 -0.041055568 -0.00016116165 0 0.041053776 0.99905795 0.014061732 0 -0.00041630262 -0.014056493 0.99990112 0 0 0 0 1</matrix>
+                                                                  <node id="mixamorigwRightHandPinky2"  name="mixamorig:RightHandPinky2" type="NODE">
+                                                                    <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                    <node id="mixamorigwRightHandPinky3_aAssimpFbxa_Translation"  name="mixamorig:RightHandPinky3_$AssimpFbx$_Translation" type="NODE">
+                                                                      <matrix sid="matrix">1 0 0 0.0121 0 1 0 1.3335 0 0 1 0 0 0 0 1</matrix>
+                                                                      <node id="mixamorigwRightHandPinky3_aAssimpFbxa_PreRotation"  name="mixamorig:RightHandPinky3_$AssimpFbx$_PreRotation" type="NODE">
+                                                                        <matrix sid="matrix">1 0 0 0 0 0.99852544 -0.054286204 0 0 0.054286204 0.99852544 0 0 0 0 1</matrix>
+                                                                        <node id="mixamorigwRightHandPinky3_aAssimpFbxa_Rotation"  name="mixamorig:RightHandPinky3_$AssimpFbx$_Rotation" type="NODE">
+                                                                          <matrix sid="matrix">0.99876189 -0.049711771 0.0018439612 0 0.04953865 0.99729675 0.054269403 0 -0.0045368043 -0.054110862 0.99852461 0 0 0 0 1</matrix>
+                                                                          <node id="mixamorigwRightHandPinky3"  name="mixamorig:RightHandPinky3" type="NODE">
+                                                                            <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                                                            <node id="mixamorigwRightHandPinky4"  name="mixamorig:RightHandPinky4" type="NODE">
+                                                                              <matrix sid="matrix">1 0 0 0.034400001 0 1 0 0.58429998 0 0 1 0 0 0 0 1</matrix>
+                                                                            </node>
+                                                                          </node>
+                                                                        </node>
+                                                                      </node>
+                                                                    </node>
+                                                                  </node>
+                                                                </node>
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node id="mixamorigwLeftUpLeg_aAssimpFbxa_Translation"  name="mixamorig:LeftUpLeg_$AssimpFbx$_Translation" type="NODE">
+          <matrix sid="matrix">1 0 0 8.2788 0 1 0 -4.6609998 0 0 1 -0.90350002 0 0 0 1</matrix>
+          <node id="mixamorigwLeftUpLeg_aAssimpFbxa_PreRotation"  name="mixamorig:LeftUpLeg_$AssimpFbx$_PreRotation" type="NODE">
+            <matrix sid="matrix">-0.9931789 0.11660019 6.7427754e-07 0 -0.11642927 -0.9917227 -0.054131448 0 -0.0063110688 -0.053762294 0.99853379 0 0 0 0 1</matrix>
+            <node id="mixamorigwLeftUpLeg_aAssimpFbxa_Rotation"  name="mixamorig:LeftUpLeg_$AssimpFbx$_Rotation" type="NODE">
+              <matrix sid="matrix">0.9938398 0.11066794 0.0059195645 0 -0.11066376 0.99385738 -0.001030159 0 -0.0059972084 0.00036873168 0.99998194 0 0 0 0 1</matrix>
+              <node id="mixamorigwLeftUpLeg"  name="mixamorig:LeftUpLeg" type="NODE">
+                <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                <node id="mixamorigwLeftLeg_aAssimpFbxa_Translation"  name="mixamorig:LeftLeg_$AssimpFbx$_Translation" type="NODE">
+                  <matrix sid="matrix">1 0 0 -0 0 1 0 49.698799 0 0 1 -0 0 0 0 1</matrix>
+                  <node id="mixamorigwLeftLeg_aAssimpFbxa_PreRotation"  name="mixamorig:LeftLeg_$AssimpFbx$_PreRotation" type="NODE">
+                    <matrix sid="matrix">0.9999221 0.012396194 0.0014781785 0 -0.012484016 0.99288791 0.11839647 0 0 -0.11840569 0.99296528 0 0 0 0 1</matrix>
+                    <node id="mixamorigwLeftLeg_aAssimpFbxa_Rotation"  name="mixamorig:LeftLeg_$AssimpFbx$_Rotation" type="NODE">
+                      <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                      <node id="mixamorigwLeftLeg"  name="mixamorig:LeftLeg" type="NODE">
+                        <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                        <node id="mixamorigwLeftFoot_aAssimpFbxa_Translation"  name="mixamorig:LeftFoot_$AssimpFbx$_Translation" type="NODE">
+                          <matrix sid="matrix">1 0 0 -0 0 1 0 51.543701 0 0 1 -0 0 0 0 1</matrix>
+                          <node id="mixamorigwLeftFoot_aAssimpFbxa_PreRotation"  name="mixamorig:LeftFoot_$AssimpFbx$_PreRotation" type="NODE">
+                            <matrix sid="matrix">0.97924477 -0.16584216 -0.11651649 0 0 0.5748753 -0.818241 0 0.20268132 0.80125821 0.56294364 0 0 0 0 1</matrix>
+                            <node id="mixamorigwLeftFoot_aAssimpFbxa_Rotation"  name="mixamorig:LeftFoot_$AssimpFbx$_Rotation" type="NODE">
+                              <matrix sid="matrix">0.99407178 -0.076277964 0.07747899 0 0.077932261 0.996786 -0.018552825 0 -0.075814806 0.024480952 0.9968214 0 0 0 0 1</matrix>
+                              <node id="mixamorigwLeftFoot"  name="mixamorig:LeftFoot" type="NODE">
+                                <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                <node id="mixamorigwLeftToeBase_aAssimpFbxa_Translation"  name="mixamorig:LeftToeBase_$AssimpFbx$_Translation" type="NODE">
+                                  <matrix sid="matrix">1 0 0 -0 0 1 0 20.823299 0 0 1 0 0 0 0 1</matrix>
+                                  <node id="mixamorigwLeftToeBase_aAssimpFbxa_PreRotation"  name="mixamorig:LeftToeBase_$AssimpFbx$_PreRotation" type="NODE">
+                                    <matrix sid="matrix">0.96513081 -0.18560611 -0.18458846 0 0 0.70516032 -0.70904791 0 0.26176807 0.68432397 0.68057197 0 0 0 0 1</matrix>
+                                    <node id="mixamorigwLeftToeBase_aAssimpFbxa_Rotation"  name="mixamorig:LeftToeBase_$AssimpFbx$_Rotation" type="NODE">
+                                      <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                      <node id="mixamorigwLeftToeBase"  name="mixamorig:LeftToeBase" type="NODE">
+                                        <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                        <node id="mixamorigwLeftToe_End"  name="mixamorig:LeftToe_End" type="NODE">
+                                          <matrix sid="matrix">1 0 0 0 0 1 0 7.6198001 0 0 1 0 0 0 0 1</matrix>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node id="mixamorigwRightUpLeg_aAssimpFbxa_Translation"  name="mixamorig:RightUpLeg_$AssimpFbx$_Translation" type="NODE">
+          <matrix sid="matrix">1 0 0 -8.2788 0 1 0 -4.6609998 0 0 1 0.60960001 0 0 0 1</matrix>
+          <node id="mixamorigwRightUpLeg_aAssimpFbxa_PreRotation"  name="mixamorig:RightUpLeg_$AssimpFbx$_PreRotation" type="NODE">
+            <matrix sid="matrix">-0.99315989 -0.11676184 -5.539041e-07 0 0.11675543 -0.99310541 0.010473672 0 -0.0012234754 0.010401967 0.9999451 0 0 0 0 1</matrix>
+            <node id="mixamorigwRightUpLeg_aAssimpFbxa_Rotation"  name="mixamorig:RightUpLeg_$AssimpFbx$_Rotation" type="NODE">
+              <matrix sid="matrix">0.99384028 -0.11081608 0.0011452317 0 0.11081592 0.99384093 0.00019965795 0 -0.0011603034 -7.1518225e-05 0.99999934 0 0 0 0 1</matrix>
+              <node id="mixamorigwRightUpLeg"  name="mixamorig:RightUpLeg" type="NODE">
+                <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                <node id="mixamorigwRightLeg_aAssimpFbxa_Translation"  name="mixamorig:RightLeg_$AssimpFbx$_Translation" type="NODE">
+                  <matrix sid="matrix">1 0 0 0 0 1 0 49.629601 0 0 1 0 0 0 0 1</matrix>
+                  <node id="mixamorigwRightLeg_aAssimpFbxa_PreRotation"  name="mixamorig:RightLeg_$AssimpFbx$_PreRotation" type="NODE">
+                    <matrix sid="matrix">0.99993068 -0.011756714 -0.00063258444 0 0.011773719 0.9984864 0.053724788 0 0 -0.053728513 0.9985556 0 0 0 0 1</matrix>
+                    <node id="mixamorigwRightLeg_aAssimpFbxa_Rotation"  name="mixamorig:RightLeg_$AssimpFbx$_Rotation" type="NODE">
+                      <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                      <node id="mixamorigwRightLeg"  name="mixamorig:RightLeg" type="NODE">
+                        <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                        <node id="mixamorigwRightFoot_aAssimpFbxa_Translation"  name="mixamorig:RightFoot_$AssimpFbx$_Translation" type="NODE">
+                          <matrix sid="matrix">1 0 0 0 0 1 0 50.832199 0 0 1 0 0 0 0 1</matrix>
+                          <node id="mixamorigwRightFoot_aAssimpFbxa_PreRotation"  name="mixamorig:RightFoot_$AssimpFbx$_PreRotation" type="NODE">
+                            <matrix sid="matrix">0.98130512 0.15006812 0.1204984 0 0 0.62610042 -0.77974242 0 -0.19245858 0.76516521 0.61439556 0 0 0 0 1</matrix>
+                            <node id="mixamorigwRightFoot_aAssimpFbxa_Rotation"  name="mixamorig:RightFoot_$AssimpFbx$_Rotation" type="NODE">
+                              <matrix sid="matrix">0.99407053 0.070875749 -0.082464233 0 -0.072631709 0.99718744 -0.018488398 0 0.080921926 0.02436829 0.99642247 0 0 0 0 1</matrix>
+                              <node id="mixamorigwRightFoot"  name="mixamorig:RightFoot" type="NODE">
+                                <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                <node id="mixamorigwRightToeBase_aAssimpFbxa_Translation"  name="mixamorig:RightToeBase_$AssimpFbx$_Translation" type="NODE">
+                                  <matrix sid="matrix">1 0 0 0 0 1 0 22.250999 0 0 1 -0 0 0 0 1</matrix>
+                                  <node id="mixamorigwRightToeBase_aAssimpFbxa_PreRotation"  name="mixamorig:RightToeBase_$AssimpFbx$_PreRotation" type="NODE">
+                                    <matrix sid="matrix">0.97788411 0.13869604 0.15654425 0 0 0.74848717 -0.6631493 0 -0.20914754 0.64848316 0.73193371 0 0 0 0 1</matrix>
+                                    <node id="mixamorigwRightToeBase_aAssimpFbxa_Rotation"  name="mixamorig:RightToeBase_$AssimpFbx$_Rotation" type="NODE">
+                                      <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                      <node id="mixamorigwRightToeBase"  name="mixamorig:RightToeBase" type="NODE">
+                                        <matrix sid="matrix">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+                                        <node id="mixamorigwRightToe_End"  name="mixamorig:RightToe_End" type="NODE">
+                                          <matrix sid="matrix">1 0 0 0 0 1 0 8.6803999 0 0 1 0 0 0 0 1</matrix>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <library_animations>
+    <animation id="mixamo.comAnimId0" name="mixamo.com">
+      <source id="mixamorigwHead_matrix-input" name="mixamorig:Head_matrix-input">
+        <float_array id="mixamorigwHead_matrix-input-array" count="26"> 0 1 4 5 7 8 9 10 11 12 13 14 15 16 20 21 24 25 26 27 29 30 31 32 33 34 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwHead_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwHead_matrix-output" name="mixamorig:Head_matrix-output">
+        <float_array id="mixamorigwHead_matrix-output-array" count="416"> 0.70411623 0.3045035 0.64148098 0 -0.31669477 0.94322842 -0.10012216 8.6863003 -0.63555068 -0.13265602 0.7605772 2.2177 0 0 0 1 0.70298481 0.30094939 0.64439261 0 -0.31285143 0.94454122 -0.099829331 8.6863003 -0.63869894 -0.13142064 0.75815058 2.2177 0 0 0 1 0.69602191 0.29181084 0.65604866 0 -0.29977703 0.94834733 -0.10378302 8.6863003 -0.6524471 -0.12443307 0.74754882 2.2177 0 0 0 1 0.69429469 0.28897801 0.65912563 0 -0.29596409 0.94946408 -0.1045141 8.6863003 -0.65601844 -0.12251393 0.744735 2.2177 0 0 0 1 0.69146425 0.28565416 0.663535 0 -0.29262888 0.9505254 -0.10425835 8.6863003 -0.66048872 -0.12207863 0.74084502 2.2177 0 0 0 1 0.69112885 0.28358245 0.66477203 0 -0.29236859 0.9508853 -0.10167398 8.6863003 -0.66095489 -0.12408865 0.74009502 2.2177 0 0 0 1 0.69113499 0.28275943 0.66511619 0 -0.29463971 0.95057517 -0.097950265 8.6863003 -0.65993929 -0.12827276 0.7402879 2.2177 0 0 0 1 0.69103158 0.2823984 0.66537696 0 -0.29711848 0.95013481 -0.094680622 8.6863003 -0.65893549 -0.13226849 0.74047899 2.2177 0 0 0 1 0.68830746 0.2818625 0.66842085 0 -0.29523349 0.95050907 -0.096797436 8.6863003 -0.66262358 -0.13071382 0.73745775 2.2177 0 0 0 1 0.68150425 0.28279862 0.67496437 0 -0.28896832 0.95135874 -0.10683503 8.6863003 -0.67234606 -0.12223479 0.73007488 2.2177 0 0 0 1 0.67501426 0.28658646 0.67987055 0 -0.28513736 0.95121217 -0.11786474 8.6863003 -0.68047959 -0.11429611 0.72379827 2.2177 0 0 0 1 0.67505765 0.29096892 0.67796326 0 -0.28893253 0.94980597 -0.1199444 8.6863003 -0.67883366 -0.11491625 0.7252441 2.2177 0 0 0 1 0.68116039 0.29151198 0.67159593 0 -0.29520321 0.94879687 -0.11242598 8.6863003 -0.6699816 -0.12167718 0.73233813 2.2177 0 0 0 1 0.68728352 0.28739068 0.66711915 0 -0.29611918 0.94947672 -0.10395879 8.6863003 -0.66329086 -0.12609762 0.7376616 2.2177 0 0 0 1 0.71300912 0.26593849 0.64876401 0 -0.28635195 0.95504326 -0.076778635 8.6863003 -0.64001608 -0.13103098 0.75710654 2.2177 0 0 0 1 0.72107732 0.25934643 0.64248496 0 -0.28522533 0.95619482 -0.065863356 8.6863003 -0.63142222 -0.13576043 0.76346254 2.2177 0 0 0 1 0.73203981 0.24977627 0.63382143 0 -0.27890185 0.95870382 -0.055684794 8.6863003 -0.62155575 -0.13601047 0.77147239 2.2177 0 0 0 1 0.73140216 0.25416362 0.63281256 0 -0.27778208 0.95851511 -0.06391979 8.6863003 -0.62280643 -0.12903289 0.77166224 2.2177 0 0 0 1 0.72877622 0.26227432 0.63253248 0 -0.27713031 0.95767772 -0.077795677 8.6863003 -0.62616616 -0.11859828 0.77061683 2.2177 0 0 0 1 0.72212994 0.27539691 0.63457441 0 -0.27924836 0.95532513 -0.096820705 8.6863003 -0.63288903 -0.10728675 0.76677305 2.2177 0 0 0 1 0.70416296 0.30560592 0.6409052 0 -0.29801652 0.94648719 -0.12388716 8.6863003 -0.64446914 -0.10376357 0.75755697 2.2177 0 0 0 1 0.70241201 0.31063321 0.64040953 0 -0.30729756 0.94391495 -0.12080054 8.6863003 -0.64201683 -0.11194454 0.75847405 2.2177 0 0 0 1 0.70439953 0.3089571 0.6390357 0 -0.31182155 0.94346595 -0.1124248 8.6863003 -0.63764286 -0.12007315 0.76091647 2.2177 0 0 0 1 0.70550787 0.30621323 0.63913375 0 -0.31355116 0.94363761 -0.1059895 8.6863003 -0.63556612 -0.12562472 0.76175719 2.2177 0 0 0 1 0.70473588 0.30520031 0.64046872 0 -0.31508973 0.94346911 -0.10288097 8.6863003 -0.63566172 -0.12930121 0.76106197 2.2177 0 0 0 1 0.70411623 0.30450362 0.64148098 0 -0.31669489 0.94322836 -0.10012224 8.6863003 -0.63555068 -0.13265602 0.7605772 2.2177 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwHead_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwHead_matrix-interpolation">
+        <Name_array id="mixamorigwHead_matrix-interpolation-array" count="26"> LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwHead_matrix-interpolation-array" count="26" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwHips_matrix-input" name="mixamorig:Hips_matrix-input">
+        <float_array id="mixamorigwHips_matrix-input-array" count="42"> 0 1 4 5 7 8 8 9 9 10 10 11 11 12 13 14 15 16 16 20 20 21 21 24 24 25 25 26 26 27 27 29 29 30 30.999998 31 32 32 33 33 34 34 </float_array>
+        <technique_common>
+          <accessor count="42" offset="0" source="#mixamorigwHips_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwHips_matrix-output" name="mixamorig:Hips_matrix-output">
+        <float_array id="mixamorigwHips_matrix-output-array" count="672"> -0.93743575 -0.20727931 -0.27973199 0.80289614 -0.19552532 0.97822469 -0.069614604 101.65698 0.28807047 -0.010564527 -0.957551 2.9842768 0 0 0 1 -0.94392091 -0.19941217 -0.26314998 -3.4516082 -0.18799539 0.97980309 -0.068143144 102.20863 0.27142373 -0.014850757 -0.96234536 3.1462481 0 0 0 1 -0.9603889 -0.1830985 -0.21006577 -16.660561 -0.17149292 0.98252493 -0.072353013 103.29306 0.21964259 -0.033462249 -0.9750061 3.7492523 0 0 0 1 -0.96472615 -0.17979634 -0.19229287 -21.259306 -0.16857307 0.98295599 -0.073351815 103.62125 0.20220384 -0.038349029 -0.97859222 4.0472693 0 0 0 1 -0.97246969 -0.1670455 -0.16247644 -31.092817 -0.15729809 0.98498082 -0.071204208 103.88333 0.17193049 -0.043686692 -0.98414016 4.5213885 0 0 0 1 -0.97478127 -0.16232188 -0.15314578 -36.550541 -0.15260452 0.98556656 -0.073283412 103.73744 0.16283084 -0.048064545 -0.98548281 4.3959827 0 0 0 1 -0.97478127 -0.16232188 -0.15314578 -36.550541 -0.15260452 0.98556656 -0.073283412 103.73744 0.16283084 -0.048064545 -0.98548281 4.3959827 0 0 0 1 -0.97587347 -0.16018106 -0.14836644 -42.312065 -0.15029654 0.98574102 -0.075667925 103.56149 0.15837148 -0.051543377 -0.98603302 4.104939 0 0 0 1 -0.97587347 -0.16018106 -0.14836644 -42.312065 -0.15029654 0.98574102 -0.075667925 103.56149 0.15837148 -0.051543377 -0.98603302 4.104939 0 0 0 1 -0.97678292 -0.15788636 -0.14480029 -48.410896 -0.14810702 0.98604184 -0.076064497 103.55642 0.15478869 -0.052852556 -0.98653293 3.909138 0 0 0 1 -0.97678292 -0.15788636 -0.14480029 -48.410896 -0.14810702 0.98604184 -0.076064497 103.55642 0.15478869 -0.052852556 -0.98653293 3.909138 0 0 0 1 -0.97824317 -0.15687509 -0.13575998 -54.488556 -0.14742932 0.986063 -0.077099405 103.83028 0.14596285 -0.055406954 -0.98773754 3.8045096 0 0 0 1 -0.97824317 -0.15687509 -0.13575998 -54.488556 -0.14742932 0.986063 -0.077099405 103.83028 0.14596285 -0.055406954 -0.98773754 3.8045096 0 0 0 1 -0.97925472 -0.16126697 -0.12269131 -60.026226 -0.15199995 0.98501199 -0.081531473 104.38869 0.13400075 -0.061191007 -0.9890902 3.6792018 0 0 0 1 -0.97801107 -0.17229913 -0.11750398 -65.001938 -0.16275537 0.98286313 -0.086549304 105.20963 0.13040268 -0.065521784 -0.98929369 3.4864497 0 0 0 1 -0.9742468 -0.18680714 -0.12627858 -69.584373 -0.17645276 0.9802928 -0.088828504 106.14372 0.14038378 -0.064258687 -0.98800975 3.2953222 0 0 0 1 -0.97002399 -0.19870616 -0.13988718 -73.878319 -0.18740833 0.97815967 -0.089898556 106.97062 0.15469539 -0.060987782 -0.98607755 3.1862247 0 0 0 1 -0.96777928 -0.20372219 -0.14798856 -77.971092 -0.19167145 0.97716355 -0.091724895 107.77494 0.16329542 -0.060404271 -0.98472631 3.1776452 0 0 0 1 -0.96777928 -0.20372219 -0.14798856 -77.971092 -0.19167145 0.97716355 -0.091724895 107.77494 0.16329542 -0.060404271 -0.98472631 3.1776452 0 0 0 1 -0.97305989 -0.16510534 -0.16091876 -93.487488 -0.1511533 0.98388863 -0.095477231 109.32014 0.17408992 -0.068581663 -0.98233867 3.4172401 0 0 0 1 -0.97305989 -0.16510534 -0.16091876 -93.487488 -0.1511533 0.98388863 -0.095477231 109.32014 0.17408992 -0.068581663 -0.98233867 3.4172401 0 0 0 1 -0.97493196 -0.14653847 -0.16743274 -97.555367 -0.13175197 0.98659348 -0.096305281 109.16144 0.17930047 -0.071831532 -0.98116833 3.3225839 0 0 0 1 -0.97493196 -0.14653847 -0.16743274 -97.555367 -0.13175197 0.98659348 -0.096305281 109.16144 0.17930047 -0.071831532 -0.98116833 3.3225839 0 0 0 1 -0.97266287 -0.1155076 -0.20145665 -110.71259 -0.095888652 0.9898814 -0.10459559 108.06234 0.21149975 -0.082418844 -0.97389686 2.9455421 0 0 0 1 -0.97266287 -0.1155076 -0.20145665 -110.71259 -0.095888652 0.9898814 -0.10459559 108.06234 0.21149975 -0.082418844 -0.97389686 2.9455421 0 0 0 1 -0.96766251 -0.12065488 -0.22152087 -115.10641 -0.098108597 0.98906165 -0.11014353 107.53065 0.23238717 -0.084848665 -0.96891534 2.8345549 0 0 0 1 -0.96766251 -0.1206549 -0.22152087 -115.10641 -0.098108612 0.98906165 -0.11014354 107.53065 0.23238717 -0.08484868 -0.96891534 2.8345549 0 0 0 1 -0.95943677 -0.1370483 -0.24637222 -119.40089 -0.11096593 0.98692918 -0.11686471 106.81319 0.25916803 -0.084785342 -0.96210384 2.7003069 0 0 0 1 -0.95943677 -0.1370483 -0.24637222 -119.40089 -0.11096593 0.98692918 -0.11686471 106.81319 0.25916803 -0.084785342 -0.96210384 2.7003069 0 0 0 1 -0.94954646 -0.15994596 -0.26977471 -123.38402 -0.13106064 0.9838388 -0.12200113 106.05478 0.28492841 -0.080488913 -0.95516342 2.592433 0 0 0 1 -0.94954646 -0.15994596 -0.26977471 -123.38402 -0.13106064 0.9838388 -0.12200113 106.05478 0.28492841 -0.080488913 -0.95516342 2.592433 0 0 0 1 -0.93461514 -0.19956879 -0.29439268 -130.68507 -0.1732575 0.97835171 -0.11318026 104.08649 0.31060681 -0.05477424 -0.94895899 2.8305612 0 0 0 1 -0.93461502 -0.19956879 -0.29439265 -130.68507 -0.1732575 0.97835171 -0.11318025 104.08649 0.31060678 -0.054774225 -0.94895899 2.8305612 0 0 0 1 -0.93065524 -0.21214929 -0.29811677 -134.3085 -0.19035855 0.97653854 -0.10067809 102.82224 0.31248131 -0.036947511 -0.94920516 3.1266038 0 0 0 1 -0.92928219 -0.21931818 -0.29721153 -137.83565 -0.20151399 0.9753716 -0.089678533 101.86511 0.30955982 -0.023444371 -0.95059121 3.2305751 0 0 0 1 -0.92928219 -0.21931818 -0.29721153 -137.83565 -0.20151399 0.9753716 -0.089678518 101.86511 0.30955982 -0.023444364 -0.95059121 3.2305751 0 0 0 1 -0.93024409 -0.22058587 -0.29323775 -141.3091 -0.20545724 0.97523814 -0.081839643 101.38572 0.30402932 -0.015883008 -0.95253074 3.1462839 0 0 0 1 -0.93024433 -0.22058585 -0.29323775 -141.3091 -0.20545727 0.97523814 -0.081839636 101.38572 0.30402929 -0.015882997 -0.95253098 3.1462836 0 0 0 1 -0.9329688 -0.21555531 -0.28827932 -144.96124 -0.20248128 0.97642487 -0.074805282 101.32266 0.29760775 -0.011419829 -0.95461982 3.0608828 0 0 0 1 -0.9329688 -0.21555531 -0.28827932 -144.96124 -0.20248128 0.97642487 -0.074805275 101.32266 0.29760775 -0.011419825 -0.95461982 3.0608828 0 0 0 1 -0.93743575 -0.20727931 -0.27973199 -148.86725 -0.19552532 0.97822469 -0.069614604 101.65698 0.28807047 -0.010564527 -0.957551 2.9842775 0 0 0 1 -0.93743575 -0.20727931 -0.27973199 -148.86725 -0.19552532 0.97822469 -0.069614604 101.65698 0.28807047 -0.010564527 -0.957551 2.9842775 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="42" offset="0" source="#mixamorigwHips_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwHips_matrix-interpolation">
+        <Name_array id="mixamorigwHips_matrix-interpolation-array" count="42"> LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwHips_matrix-interpolation-array" count="42" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-input" name="mixamorig:RightHandIndex1_$AssimpFbx$_Rotation_matrix-input">
+        <float_array id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-input-array" count="1"> 0 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-output" name="mixamorig:RightHandIndex1_$AssimpFbx$_Rotation_matrix-output">
+        <float_array id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-output-array" count="16"> 0.99755317 -0.068972684 0.011423171 0 0.069873445 0.98904306 -0.13004456 0 -0.0023284857 0.13052453 0.99144232 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-interpolation">
+        <Name_array id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1"> LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-input" name="mixamorig:RightHandIndex2_$AssimpFbx$_Rotation_matrix-input">
+        <float_array id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-input-array" count="1"> 0 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-output" name="mixamorig:RightHandIndex2_$AssimpFbx$_Rotation_matrix-output">
+        <float_array id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-output-array" count="16"> 0.99984401 -0.017450955 0.0027197707 0 0.017505746 0.95878458 -0.28359428 0 0.0023413165 0.28359768 0.95894051 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-interpolation">
+        <Name_array id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1"> LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-input" name="mixamorig:RightHandThumb1_$AssimpFbx$_Rotation_matrix-input">
+        <float_array id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-input-array" count="1"> 0 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-output" name="mixamorig:RightHandThumb1_$AssimpFbx$_Rotation_matrix-output">
+        <float_array id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-output-array" count="16"> 0.93962634 -0.28409928 0.19076158 0 0.28879136 0.95738626 0.0033382047 0 -0.18358089 0.051953621 0.98163074 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-interpolation">
+        <Name_array id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1"> LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-input" name="mixamorig:RightHandThumb2_$AssimpFbx$_Rotation_matrix-input">
+        <float_array id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-input-array" count="1"> 0 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-output" name="mixamorig:RightHandThumb2_$AssimpFbx$_Rotation_matrix-output">
+        <float_array id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-output-array" count="16"> 0.94671583 0.32167599 0.015928308 0 -0.32190046 0.9434545 0.079206847 0 0.010451306 -0.080113702 0.99673092 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="1" offset="0" source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-interpolation">
+        <Name_array id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1"> LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-interpolation-array" count="1" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine1_matrix-input" name="mixamorig:Spine1_matrix-input">
+        <float_array id="mixamorigwSpine1_matrix-input-array" count="26"> 0 1 4 5 7 8 9 10 11 12 13 14 15 16 20 21 24 25 26 27 29 30 31 32 33 34 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwSpine1_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine1_matrix-output" name="mixamorig:Spine1_matrix-output">
+        <float_array id="mixamorigwSpine1_matrix-output-array" count="416"> 0.99864537 0.019623956 -0.048190422 0 -0.01757673 0.99893993 0.042544421 9.8045998 0.048974235 -0.04163976 0.9979316 0 0 0 0 1 0.99888849 0.023179555 -0.041042797 0 -0.021336507 0.99876857 0.044787951 9.8045998 0.042030428 -0.043862455 0.99815297 0 0 0 0 1 0.99964154 0.021798987 -0.015543528 0 -0.020871909 0.99812728 0.057499211 9.8045998 0.016767845 -0.057154171 0.99822456 0 0 0 0 1 0.99980676 0.018486608 -0.0066834558 0 -0.018049631 0.99801093 0.060401868 9.8045998 0.007786788 -0.060269561 0.99815178 0 0 0 0 1 0.99986404 0.015831772 0.0046115415 0 -0.016087212 0.99794912 0.061957996 9.8045998 -0.0036211787 -0.062023763 0.99806809 0 0 0 0 1 0.99984533 0.017034706 0.004356822 0 -0.017271118 0.99794662 0.0616787 9.8045998 -0.0032971972 -0.061744414 0.99808657 0 0 0 0 1 0.99981278 0.019188778 0.0024864471 0 -0.019303722 0.9979983 0.060222466 9.8045998 -0.0013258748 -0.060259193 0.99818182 0 0 0 0 1 0.99977165 0.021256529 0.0021901312 0 -0.021348296 0.99805743 0.058527332 9.8045998 -0.00094178907 -0.058560725 0.99828333 0 0 0 0 1 0.99974358 0.022436962 0.0030340119 0 -0.022576153 0.99802965 0.058540501 9.8045998 -0.0017145632 -0.058593985 0.99828041 0 0 0 0 1 0.99974388 0.022605533 0.00105731 0 -0.022628253 0.99794459 0.059954703 9.8045998 0.00030017112 -0.059963271 0.99820054 0 0 0 0 1 0.99974877 0.021687921 -0.0056486833 0 -0.021310734 0.99797428 0.05994362 9.8045998 0.0069372929 -0.059808187 0.99818569 0 0 0 0 1 0.99971688 0.019664709 -0.01339512 0 -0.018866159 0.99817663 0.057336979 9.8045998 0.014498211 -0.057068035 0.99826503 0 0 0 0 1 0.99969745 0.017633101 -0.017150126 0 -0.016676662 0.99838012 0.054397292 9.8045998 0.018081538 -0.054094829 0.99837208 0 0 0 0 1 0.99971443 0.017267309 -0.01651499 0 -0.016367365 0.99845195 0.053156942 9.8045998 0.0174073 -0.052871455 0.99844962 0 0 0 0 1 0.99929434 0.032253418 -0.019245256 0 -0.031262495 0.99827278 0.049740452 9.8045998 0.020816313 -0.049103703 0.99857676 0 0 0 0 1 0.99912077 0.036227737 -0.021096874 0 -0.03516316 0.99818856 0.04881601 9.8045998 0.02282715 -0.048031259 0.99858499 0 0 0 0 1 0.99869943 0.037045386 -0.035030656 0 -0.035394743 0.99828529 0.046620902 9.8045998 0.036697678 -0.045320362 0.99829823 0 0 0 0 1 0.99842018 0.033174753 -0.045349699 0 -0.031095818 0.99846637 0.045803696 9.8045998 0.046799678 -0.04432115 0.99792057 0 0 0 0 1 0.9981336 0.025617566 -0.055433676 0 -0.023167387 0.99874508 0.044400297 9.8045998 0.056501541 -0.043033171 0.99747467 0 0 0 0 1 0.99793231 0.016921561 -0.062005788 0 -0.014339678 0.99902099 0.041850396 9.8045998 0.062653258 -0.04087472 0.99719799 0 0 0 0 1 0.9979977 0.0082718097 -0.062706828 0 -0.0059785298 0.99930942 0.036671277 9.8045998 0.062966876 -0.036222953 0.99735796 0 0 0 0 1 0.9981541 0.0085519627 -0.06012658 0 -0.006364244 0.99931401 0.036483027 9.8045998 0.060397334 -0.036033027 0.99752384 0 0 0 0 1 0.99828029 0.010862229 -0.057605825 0 -0.0086968932 0.99925101 0.037707243 9.8045998 0.05797226 -0.037141409 0.99762708 0 0 0 0 1 0.99836421 0.014146913 -0.055396508 0 -0.011984598 0.99916059 0.039172921 9.8045998 0.055904187 -0.038444944 0.99769562 0 0 0 0 1 0.99846333 0.01718004 -0.05268595 0 -0.015052252 0.99906534 0.040520493 9.8045998 0.05333285 -0.039665185 0.99778861 0 0 0 0 1 0.99864537 0.019623954 -0.048190381 0 -0.017576728 0.99893993 0.042544425 9.8045998 0.04897419 -0.04163976 0.99793172 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwSpine1_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine1_matrix-interpolation">
+        <Name_array id="mixamorigwSpine1_matrix-interpolation-array" count="26"> LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwSpine1_matrix-interpolation-array" count="26" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine2_matrix-input" name="mixamorig:Spine2_matrix-input">
+        <float_array id="mixamorigwSpine2_matrix-input-array" count="26"> 0 1 4 5 7 8 9 10 11 12 13 14 15 16 20 21 24 25 26 27 29 30 31 32 33 34 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwSpine2_matrix-input-array" stride="1">
+            <param name="TIME" type="float" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine2_matrix-output" name="mixamorig:Spine2_matrix-output">
+        <float_array id="mixamorigwSpine2_matrix-output-array" count="416"> 0.99864537 0.019624025 -0.048190359 0 -0.017576804 0.99893987 0.042544402 11.2053 0.048974168 -0.041639734 0.99793172 0 0 0 0 1 0.99888849 0.023179537 -0.041042775 0 -0.021336488 0.99876857 0.044787977 11.2053 0.042030405 -0.043862488 0.99815297 0 0 0 0 1 0.99964154 0.021799067 -0.01554342 0 -0.020871995 0.99812734 0.057499148 11.2053 0.01676774 -0.057154112 0.99822456 0 0 0 0 1 0.99980676 0.018486582 -0.0066834735 0 -0.018049605 0.99801093 0.060401887 11.2053 0.0077868039 -0.060269579 0.99815178 0 0 0 0 1 0.99986404 0.015831707 0.004611467 0 -0.016087143 0.99794912 0.061958008 11.2053 -0.0036211081 -0.062023766 0.99806809 0 0 0 0 1 0.99984533 0.017034657 0.0043567237 0 -0.017271062 0.99794662 0.061678749 11.2053 -0.0032971015 -0.061744455 0.99808657 0 0 0 0 1 0.99981278 0.019188754 0.0024863679 0 -0.019303694 0.9979983 0.060222529 11.2053 -0.0013257957 -0.060259253 0.99818188 0 0 0 0 1 0.99977165 0.021256562 0.002190107 0 -0.021348329 0.99805743 0.058527354 11.2053 -0.00094176247 -0.058560748 0.99828333 0 0 0 0 1 0.99974358 0.022436935 0.0030340008 0 -0.022576127 0.99802965 0.058540516 11.2053 -0.0017145531 -0.058594 0.99828041 0 0 0 0 1 0.99974388 0.022605568 0.0010573792 0 -0.022628292 0.99794459 0.059954707 11.2053 0.00030010426 -0.059963282 0.99820054 0 0 0 0 1 0.99974877 0.021687873 -0.0056487215 0 -0.021310685 0.99797428 0.059943669 11.2053 0.0069373292 -0.059808236 0.99818569 0 0 0 0 1 0.99971682 0.019664599 -0.013395211 0 -0.01886604 0.99817663 0.057336982 11.2053 0.014498294 -0.057068039 0.99826503 0 0 0 0 1 0.99969745 0.017632985 -0.017150162 0 -0.016676543 0.99838012 0.054397345 11.2053 0.018081566 -0.054094881 0.99837208 0 0 0 0 1 0.99971443 0.017267261 -0.016515 0 -0.01636732 0.99845195 0.053156871 11.2053 0.017407306 -0.052871384 0.99844962 0 0 0 0 1 0.99929434 0.032253366 -0.019245287 0 -0.031262442 0.99827278 0.049740449 11.2053 0.020816341 -0.0491037 0.99857676 0 0 0 0 1 0.99912077 0.036227718 -0.021096833 0 -0.035163149 0.99818856 0.048815981 11.2053 0.022827109 -0.04803123 0.99858499 0 0 0 0 1 0.99869931 0.037045486 -0.035030674 0 -0.03539484 0.99828529 0.046620943 11.2053 0.036697701 -0.045320395 0.99829823 0 0 0 0 1 0.99842018 0.033174716 -0.04534968 0 -0.03109578 0.99846637 0.045803707 11.2053 0.046799652 -0.044321161 0.99792057 0 0 0 0 1 0.9981336 0.025617545 -0.055433601 0 -0.02316737 0.99874508 0.044400278 11.2053 0.056501467 -0.04303316 0.99747467 0 0 0 0 1 0.99793231 0.016921572 -0.062005766 0 -0.014339693 0.99902099 0.04185034 11.2053 0.062653236 -0.040874664 0.99719799 0 0 0 0 1 0.9979977 0.0082718814 -0.062706754 0 -0.0059786052 0.99930942 0.036671273 11.2053 0.062966801 -0.03622295 0.99735796 0 0 0 0 1 0.9981541 0.0085519776 -0.06012658 0 -0.0063642585 0.99931401 0.036483031 11.2053 0.060397334 -0.036033023 0.99752384 0 0 0 0 1 0.99828023 0.01086223 -0.057605769 0 -0.0086968951 0.99925101 0.037707239 11.2053 0.0579722 -0.037141405 0.99762708 0 0 0 0 1 0.99836421 0.01414701 -0.055396382 0 -0.011984702 0.99916059 0.039172903 11.2053 0.055904061 -0.038444918 0.99769562 0 0 0 0 1 0.99846333 0.017180057 -0.052686106 0 -0.015052264 0.99906534 0.040520485 11.2053 0.053333007 -0.039665177 0.99778861 0 0 0 0 1 0.99864537 0.019624034 -0.048190389 0 -0.01757681 0.99893987 0.042544417 11.2053 0.048974197 -0.041639749 0.99793172 0 0 0 0 1 </float_array>
+        <technique_common>
+          <accessor count="26" offset="0" source="#mixamorigwSpine2_matrix-output-array" stride="16">
+            <param name="TRANSFORM" type="float4x4" />
+          </accessor>
+        </technique_common>
+      </source>
+      <source id="mixamorigwSpine2_matrix-interpolation">
+        <Name_array id="mixamorigwSpine2_matrix-interpolation-array" count="26"> LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR LINEAR </Name_array>
+        <technique_common>
+          <accessor source="#mixamorigwSpine2_matrix-interpolation-array" count="26" stride="1">
+            <param name="INTERPOLATION" type="name"></param>
+          </accessor>
+        </technique_common>
+      </source>
+      <sampler id="mixamorigwHead_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwHead_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwHead_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwHead_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwHips_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwHips_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwHips_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwHips_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftArm_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftArm_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftArm_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftArm_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftFoot_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftFoot_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftFoot_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftFoot_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftForeArm_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftForeArm_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftForeArm_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftForeArm_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHand_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHand_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHand_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHand_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandRing1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandRing1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandRing1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandRing1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandRing2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandRing2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandRing2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandRing2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftLeg_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftLeg_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftLeg_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftLeg_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftShoulder_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftShoulder_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftShoulder_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftShoulder_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftToeBase_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftToeBase_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftToeBase_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftToeBase_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwLeftUpLeg_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwLeftUpLeg_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwLeftUpLeg_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwLeftUpLeg_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwNeck_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwNeck_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwNeck_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwNeck_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightArm_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightArm_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightArm_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightArm_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightFoot_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightFoot_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightFoot_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightFoot_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightForeArm_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightForeArm_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightForeArm_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightForeArm_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHand_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHand_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHand_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHand_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandPinky1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandPinky1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandPinky1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandPinky1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandPinky2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandPinky2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandPinky2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandPinky2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandRing1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandRing1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandRing1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandRing1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandRing2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandRing2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandRing2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandRing2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightLeg_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightLeg_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightLeg_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightLeg_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightShoulder_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightShoulder_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightShoulder_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightShoulder_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightToeBase_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightToeBase_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightToeBase_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightToeBase_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwRightUpLeg_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwRightUpLeg_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwRightUpLeg_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwRightUpLeg_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwSpine_aAssimpFbxa_Rotation_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwSpine_aAssimpFbxa_Rotation_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwSpine_aAssimpFbxa_Rotation_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwSpine_aAssimpFbxa_Rotation_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwSpine1_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwSpine1_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwSpine1_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwSpine1_matrix-interpolation"/>
+      </sampler>
+      <sampler id="mixamorigwSpine2_matrix-sampler">
+        <input semantic="INPUT" source="#mixamorigwSpine2_matrix-input"/>
+        <input semantic="OUTPUT" source="#mixamorigwSpine2_matrix-output"/>
+        <input semantic="INTERPOLATION" source="#mixamorigwSpine2_matrix-interpolation"/>
+      </sampler>
+      <channel source="#mixamorigwHead_matrix-sampler" target="mixamorigwHead/matrix"/>
+      <channel source="#mixamorigwHips_matrix-sampler" target="mixamorigwHips/matrix"/>
+      <channel source="#mixamorigwLeftArm_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftArm_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftFoot_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftFoot_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftForeArm_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftForeArm_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHand_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHand_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandIndex1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandIndex2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandMiddle1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandMiddle2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandPinky1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandPinky2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandRing1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandRing1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandRing2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandRing2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandThumb1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftHandThumb2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftLeg_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftLeg_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftShoulder_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftShoulder_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftToeBase_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftToeBase_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwLeftUpLeg_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwLeftUpLeg_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwNeck_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwNeck_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightArm_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightArm_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightFoot_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightFoot_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightForeArm_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightForeArm_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHand_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHand_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandIndex1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandIndex1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandIndex2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandIndex2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandMiddle1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandMiddle2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandPinky1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandPinky1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandPinky2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandPinky2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandRing1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandRing1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandRing2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandRing2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandThumb1_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandThumb1_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightHandThumb2_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightHandThumb2_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightLeg_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightLeg_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightShoulder_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightShoulder_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightToeBase_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightToeBase_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwRightUpLeg_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwRightUpLeg_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwSpine_aAssimpFbxa_Rotation_matrix-sampler" target="mixamorigwSpine_aAssimpFbxa_Rotation/matrix"/>
+      <channel source="#mixamorigwSpine1_matrix-sampler" target="mixamorigwSpine1/matrix"/>
+      <channel source="#mixamorigwSpine2_matrix-sampler" target="mixamorigwSpine2/matrix"/>
+    </animation>
+  </library_animations>
+  <scene>
+    <instance_visual_scene url="#RootNode" />
+  </scene>
+</COLLADA>
